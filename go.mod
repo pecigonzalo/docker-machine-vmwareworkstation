@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/rancher/machine v0.15.0-rancher145.3
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/sys v0.50.0
 )
 
